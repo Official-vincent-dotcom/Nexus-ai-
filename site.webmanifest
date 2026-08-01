@@ -1,13 +1,13 @@
 {
-  "name": "NEXUS AI Premium Assistant",
-  "short_name": "NEXUS AI",
-  "description": "Advanced AI assistant for coding, writing, research, education, productivity, and intelligent conversations.",
+  "name": "vaelith",
+  "short_name": "vaelith",
+  "description": "vaelith is an advanced AI assistant for coding, writing, research, education, productivity, business, and intelligent conversations.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0a0a1a",
-  "theme_color": "#7c3aed",
+  "background_color": "#0d0618",
+  "theme_color": "#6d28d9",
   "lang": "en",
   "categories": ["productivity", "utilities", "education"],
   "icons": [

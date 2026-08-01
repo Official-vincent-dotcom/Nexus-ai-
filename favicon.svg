@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="6" fill="#0a0a1a"/>
-  <!-- Outer hexagon ring -->
-  <polygon points="16,3 28,9.5 28,22.5 16,29 4,22.5 4,9.5" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
-  <!-- Inner glow ring -->
-  <polygon points="16,6.5 25,11.5 25,21.5 16,26.5 7,21.5 7,11.5" fill="none" stroke="#a855f7" stroke-width="0.75" opacity="0.5"/>
-  <!-- N letterform -->
-  <path d="M11 21V11l10 10V11" stroke="#e2d9f3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-  <!-- Center dot accent -->
-  <circle cx="16" cy="16" r="1.2" fill="#a855f7"/>
+  <!-- Dark background -->
+  <rect width="32" height="32" rx="6" fill="#0d0618"/>
+  <!-- Outer diamond ring -->
+  <polygon points="16,2 30,16 16,30 2,16" fill="none" stroke="#6d28d9" stroke-width="1.4"/>
+  <!-- Inner diamond ring -->
+  <polygon points="16,6 26,16 16,26 6,16" fill="none" stroke="#a78bfa" stroke-width="0.7" opacity="0.5"/>
+  <!-- V letterform — two angled strokes meeting at a sharp point -->
+  <path d="M9 9 L16 23 L23 9" stroke="#e2d9f3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Horizontal crossbar accent on the V -->
+  <line x1="11.5" y1="14.5" x2="20.5" y2="14.5" stroke="#7c3aed" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Center gem dot -->
+  <circle cx="16" cy="23" r="1.3" fill="#a78bfa"/>
 </svg>
